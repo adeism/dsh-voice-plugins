@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "TinyASR voice provider",
+    "description": "Menambahkan pengenal TinyASR yang berjalan di perangkat ini ke plugin Voice input. Di Plugins > Voice input > detail, pilih TinyASR pada Recognition service, klik Download and prepare (sekitar 34 MB untuk model bahasa Indonesia dan Melayu), lalu gunakan tombol mikrofon di samping Send. Audio ditranskripsi di komputer ini dalam bahasa Indonesia atau Melayu; Detect automatically memakai bahasa Indonesia. Plugin ini tidak punya halaman pengaturan sendiri."
+  }
+}

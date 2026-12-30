@@ -1,0 +1,37 @@
+{
+  "name": "dsh-talkback",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Hands-free talkback for DSH: auto-stop on silence, auto-send, and read assistant replies aloud with the Windows Indonesian voice.",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "tts-andika.ps1",
+    "cordis.patch.yml",
+    "locale/en.json",
+    "locale/id.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-chat"
+      ]
+    }
+  }
+}

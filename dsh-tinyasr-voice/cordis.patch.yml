@@ -1,0 +1,5 @@
+- insert:
+    - id: speech-to-text-tinyasr
+      name: dsh-tinyasr-voice
+      config:
+        dataRoot: !!js dshHomePath('speech-to-text', 'tinyasr')

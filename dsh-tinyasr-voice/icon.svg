@@ -1,0 +1,14 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tinyasr_ondevice_gradient" x1="7" y1="7" x2="29" y2="30" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67C7FE"/>
+      <stop offset="1" stop-color="#3F77D8"/>
+    </linearGradient>
+  </defs>
+  <rect x="6.5" y="13.5" width="3" height="6" rx="1.5" fill="url(#tinyasr_ondevice_gradient)"/>
+  <rect x="11.75" y="10.5" width="3" height="12" rx="1.5" fill="url(#tinyasr_ondevice_gradient)"/>
+  <rect x="17" y="6.5" width="3" height="19" rx="1.5" fill="url(#tinyasr_ondevice_gradient)"/>
+  <rect x="22.25" y="10.5" width="3" height="12" rx="1.5" fill="url(#tinyasr_ondevice_gradient)"/>
+  <rect x="27.5" y="13.5" width="3" height="6" rx="1.5" fill="url(#tinyasr_ondevice_gradient)"/>
+  <rect x="7" y="28.5" width="22" height="2" rx="1" fill="url(#tinyasr_ondevice_gradient)"/>
+</svg>

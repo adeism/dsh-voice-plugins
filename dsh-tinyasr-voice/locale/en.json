@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "TinyASR voice provider",
+    "description": "Adds an on-device TinyASR recognizer to the Voice input plugin. In Plugins > Voice input > details, choose TinyASR under Recognition service, click Download and prepare (about 34 MB for the Indonesian and Malay model), then use the microphone button beside Send. Audio is transcribed on this computer in Indonesian or Malay; Detect automatically uses Indonesian. This plugin has no settings page of its own."
+  }
+}

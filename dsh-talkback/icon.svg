@@ -1,0 +1,10 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="talkback_loop_gradient" x1="7" y1="8" x2="29" y2="28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67C7FE"/>
+      <stop offset="1" stop-color="#3F77D8"/>
+    </linearGradient>
+  </defs>
+  <path d="M9 15v6M13 11.5v13M18 8v20M23 11.5v13M27 15v6" stroke="url(#talkback_loop_gradient)" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M8 29.5c5.5 2.4 14.5 2.4 20 0" stroke="url(#talkback_loop_gradient)" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

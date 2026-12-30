@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Hands-free talkback",
+    "description": "Adds a Talkback button to the composer: it listens, stops by itself after ~1.2 s of silence, sends the transcript through the selected Voice input recognizer, reads the assistant's reply aloud with the Windows Indonesian voice (Microsoft Andika), then listens again. Needs Voice input and Read aloud enabled. Headphones are recommended to avoid the microphone hearing the spoken reply."
+  }
+}

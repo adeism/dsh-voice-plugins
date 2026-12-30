@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Hands-free talkback",
+    "description": "Menambahkan tombol Talkback di composer: mendengarkan, berhenti otomatis setelah ~1,2 detik hening, mengirim transkrip lewat pengenal Voice input yang dipilih, membacakan balasan asisten dengan suara Indonesia bawaan Windows (Microsoft Andika), lalu mendengarkan lagi. Perlu Voice input dan Read aloud aktif. Disarankan memakai headphone agar mikrofon tidak menangkap balasan yang dibacakan."
+  }
+}

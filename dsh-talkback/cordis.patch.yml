@@ -1,0 +1,8 @@
+- insert:
+    - id: talkback-windows-tts
+      disabled: !!js process.platform !== 'win32'
+      name: dsh-talkback
+    - id: text-to-speech
+      name: '@deepseek-ai/dsh-text-to-speech'
+      config:
+        defaultProvider: !!js process.platform === 'win32' ? 'windows-andika' : 'deepseek-tts'
